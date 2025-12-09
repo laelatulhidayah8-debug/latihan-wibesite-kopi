@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profil UMKM - Kopi Nusantara</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+
+</head>
+<body>
+  <header>
+    <h1>Kopi Nusantara</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang Kami</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+<section>
+      <h2>Profil Usaha Kami</h2>
+      <p>Kami berdiri sejak 2015, berkomitmen menghadirkan kopi terbaik
+langsung dari petani.</p>
+        <h3>Rating Produk: <span id="hasil-rating"></span></h3>
+
+<section class="rating-container">
+  <h2>Rating Produk</h2>
+  <div class="rating-box">
+    <img src="image/undefined.jpeg" alt="Kopi Nusantara" width="30%" />
+    <div class="bintang" id="bintang">★★★★★</div>
+    <div class="teks-rating" id="hasil-rating"></div>
+  </div>
+</section>
+
+
+      <h3>Layanan Unggulan:</h3>
+      <ul id="layanan-list"></ul>
+
+      <script>
+        let layanan = ["Gratis Ongkir", "Bayar di Tempat", "Garansi 30 Hari"];
+
+        layanan.forEach(function(item) {
+        let li = document.createElement("li");
+        li.textContent = item;
+        document.getElementById("layanan-list").appendChild(li);});
+      </script>
+
+      <h3>Produk Unggulan:</h3>
+      <p>Berikut daftar produk kopi Nusantara yang kami sediakan:</p>
+      <ul>
+        <li>Kopi Arabika Gayo</li>
+        <li>Kopi Robusta Temanggung</li>
+        <li>Kopi Liberika Riau</li>
+      </ul>
+    </nav>
+
+      <h3>Tahapan Produksi:</h3>
+      <ol>
+        <li>Pemetikan buah kopi segar</li>
+        <li>Proses sangrai tradisional</li>
+        <li>Pengemasan dan pengiriman</li>
+      </ol>
+      
+      <h3>Kunjungi Kami:</h3>
+      <p>
+        <a href="https://instagram.com/kopinusantara"
+target="_blank">Instagram Kopi Nusantara</a>
+      </p>
+    </section>
